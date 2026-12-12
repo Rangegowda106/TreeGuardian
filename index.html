@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="TreeGuardian smart tree monitoring and protection system.">
+  <title>TreeGuardian | Smart Tree Monitoring</title>
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-tree"></i></span><span>TreeGuardian</span></a>
+      <nav class="nav-links" id="mainNav"><a href="#about">About</a><a href="#mission">Mission</a><a href="#features">Features</a><a href="#impact">Impact</a></nav>
+      <div class="nav-actions">
+        <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"></button>
+        <a class="btn btn-primary" href="dashboard.html">Open Dashboard <i class="fa-solid fa-arrow-right"></i></a>
+        <button class="icon-btn menu-toggle" aria-label="Open menu" onclick="document.getElementById('mainNav').classList.toggle('open')"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <i class="fa-solid fa-leaf floating-leaf leaf-one"></i><i class="fa-solid fa-leaf floating-leaf leaf-two"></i><i class="fa-solid fa-leaf floating-leaf leaf-three"></i>
+    <div class="container">
+      <div class="hero-content fade-up">
+        <div class="hero-badge"><i class="fa-solid fa-seedling"></i> Smart stewardship for a greener tomorrow</div>
+        <h1>Every Tree Has a Story. <span style="color:#b7ef5b">Let's Protect It.</span></h1>
+        <p>Monitor, protect, and preserve every tree through smart digital technology. One record, one QR code, one healthier forest at a time.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="dashboard.html"><i class="fa-solid fa-play"></i> Get Started</a>
+          <a class="btn btn-outline" href="#features"><i class="fa-solid fa-compass"></i> Explore Features</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong data-counter="0" data-home-trees>0</strong><span>Trees Registered</span></div>
+          <div class="hero-stat"><strong data-counter="0" data-home-healthy>0</strong><span>Healthy Trees</span></div>
+          <div class="hero-stat"><strong data-counter="0" data-home-locations>0</strong><span>Locations Protected</span></div>
+          <div class="hero-stat"><strong data-counter="0" data-home-qr>0</strong><span>QR Codes Generated</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container split">
+      <div class="image-stack reveal">
+        <img src="https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?auto=format&fit=crop&w=1200&q=85" alt="Sunlight through a green forest">
+        <div class="image-badge"><strong>100%</strong><span>Tree-first monitoring</span></div>
+      </div>
+      <div class="reveal">
+        <span class="section-eyebrow"><i class="fa-solid fa-circle-nodes"></i> About TreeGuardian</span>
+        <h2 class="section-title">A living digital identity for every <span class="gradient-text">tree.</span></h2>
+        <p class="section-copy">TreeGuardian turns field observations into clear, accessible records. Register a tree, track its health, map its location, and share its story through a unique QR identity.</p>
+        <ul class="check-list">
+          <li><i class="fa-solid fa-circle-check"></i><span><strong>Simple field registration</strong><br><span class="muted">Capture species, location, photographs and planting details in minutes.</span></span></li>
+          <li><i class="fa-solid fa-circle-check"></i><span><strong>Evidence-based health records</strong><br><span class="muted">Keep user-entered observations and maintenance history in one place.</span></span></li>
+          <li><i class="fa-solid fa-circle-check"></i><span><strong>Visible impact</strong><br><span class="muted">Understand your growing canopy with useful, live analytics.</span></span></li>
+        </ul>
+        <a class="btn btn-primary" href="dashboard.html">Start Monitoring <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section mission" id="mission">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-eyebrow" style="color:#b7ef5b">Our Mission</span>
+        <h2 class="section-title">Making every tree count, <br>one story at a time.</h2>
+        <p class="section-copy">We believe meaningful conservation begins with knowing what exists, where it lives, and how it changes over time.</p>
+      </div>
+      <div class="mission-grid">
+        <article class="mission-card reveal"><i class="fa-solid fa-binoculars"></i><h3>Observe</h3><p>Build reliable records from straightforward field observations.</p></article>
+        <article class="mission-card reveal delay-1"><i class="fa-solid fa-shield-heart"></i><h3>Protect</h3><p>Surface trees that need attention before small issues become serious.</p></article>
+        <article class="mission-card reveal delay-2"><i class="fa-solid fa-earth-americas"></i><h3>Inspire</h3><p>Share the story of each tree and inspire lasting stewardship.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="container">
+      <div style="text-align:center;margin:auto;max-width:760px" class="reveal">
+        <span class="section-eyebrow"><i class="fa-solid fa-wand-magic-sparkles"></i> Everything You Need</span>
+        <h2 class="section-title" style="margin-left:auto;margin-right:auto">One platform. A complete <span class="gradient-text">tree lifecycle.</span></h2>
+        <p class="section-copy" style="margin:auto">From planting to public storytelling, TreeGuardian keeps your work organized and actionable.</p>
+      </div>
+      <div class="card-grid" style="margin-top:45px">
+        <article class="glass-card feature-card reveal"><div class="feature-icon"><i class="fa-solid fa-id-card"></i></div><h3>Digital Tree Profiles</h3><p>Detailed profiles with photographs, age, location and complete history.</p></article>
+        <article class="glass-card feature-card reveal delay-1"><div class="feature-icon"><i class="fa-solid fa-heart-pulse"></i></div><h3>Health Monitoring</h3><p>Record observations and monitor health trends without claiming automated diagnosis.</p></article>
+        <article class="glass-card feature-card reveal delay-2"><div class="feature-icon"><i class="fa-solid fa-map-location-dot"></i></div><h3>Interactive Mapping</h3><p>See every mapped tree and its health status with Leaflet and OpenStreetMap.</p></article>
+        <article class="glass-card feature-card reveal"><div class="feature-icon"><i class="fa-solid fa-qrcode"></i></div><h3>QR Tree Identity</h3><p>Generate downloadable QR codes that link to a public tree profile.</p></article>
+        <article class="glass-card feature-card reveal delay-1"><div class="feature-icon"><i class="fa-solid fa-chart-line"></i></div><h3>Live Analytics</h3><p>Understand species, locations, planting activity and health distribution.</p></article>
+        <article class="glass-card feature-card reveal delay-2"><div class="feature-icon"><i class="fa-solid fa-bell"></i></div><h3>Smart Reminders</h3><p>Schedule watering and inspection tasks to keep care routines consistent.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="impact">
+    <div class="container">
+      <div class="cta reveal">
+        <div><span class="section-eyebrow" style="color:#b7ef5b">Grow Your Impact</span><h2 style="margin-bottom:10px">Ready to protect what matters?</h2><p>Create your first digital tree profile and start building a healthier canopy today.</p></div>
+        <a class="btn" href="add-tree.html">Register a Tree <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><a class="brand" href="#"><span class="brand-mark"><i class="fa-solid fa-tree"></i></span>TreeGuardian</a><p>Smart, human-centered tree monitoring for communities, campuses, and conservation teams.</p></div>
+        <div><h4>Platform</h4><ul class="footer-links"><li><a href="dashboard.html">Dashboard</a></li><li><a href="my-trees.html">My Trees</a></li><li><a href="location.html">Map</a></li></ul></div>
+        <div><h4>Resources</h4><ul class="footer-links"><li><a href="#features">Features</a></li><li><a href="#mission">Mission</a></li><li><a href="reports.html">Reports</a></li></ul></div>
+        <div><h4>Important</h4><p style="font-size:.84rem">Records are stored in this browser. Shared public records require a backend or cloud database.</p></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 TreeGuardian. Built for a greener future.</span><span>Privacy · Accessibility · Sustainability</span></div>
+    </div>
+  </footer>
+  <script src="js/storage.js"></script><script src="js/app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const trees = TreeStorage.getTrees();
+      const healthy = trees.filter(t => t.health === "Healthy").length;
+      const locations = new Set(trees.map(t => t.location).filter(Boolean)).size;
+      const values = { "[data-home-trees]":trees.length,"[data-home-healthy]":healthy,"[data-home-locations]":locations,"[data-home-qr]":trees.length };
+      Object.entries(values).forEach(([selector,value]) => { const el=document.querySelector(selector); el.dataset.counter=value; el.textContent=value; });
+      TreeApp.initCounters();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard | TreeGuardian</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/dashboard.css"><link rel="stylesheet" href="css/forms.css"><link rel="stylesheet" href="css/trees.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body data-page="dashboard">
+<div class="dashboard-shell"><aside class="sidebar"><a class="brand" href="dashboard.html"><span class="brand-mark"><i class="fa-solid fa-tree"></i></span>TreeGuardian</a><nav class="sidebar-nav" data-sidebar-nav></nav><div class="sidebar-footer"><a class="btn btn-outline btn-block" href="index.html"><i class="fa-solid fa-house"></i>Public Home</a></div></aside><div class="sidebar-overlay"></div>
+<main class="dashboard-main"><header class="dashboard-topbar"><div style="display:flex;align-items:center;gap:12px"><button class="icon-btn menu-toggle" data-menu-toggle><i class="fa-solid fa-bars"></i></button><h1>Dashboard</h1></div><div class="topbar-tools"><div class="notification-wrap"><button class="icon-btn" data-notifications><i class="fa-solid fa-bell"></i><span class="notification-dot"></span></button><div class="notification-panel"><h4>Notifications</h4><div data-notification-list></div></div></div><button class="icon-btn" data-theme-toggle></button><div class="user-chip"><img data-profile-photo alt=""><span data-profile-name></span></div></div></header>
+<div class="dashboard-content">
+  <div class="page-head"><div><h1>Welcome back, <span data-profile-name></span></h1><p>Here is the latest health and impact overview for your trees.</p></div><a class="btn btn-primary" href="add-tree.html"><i class="fa-solid fa-plus"></i> Register Tree</a></div>
+  <div class="stats-grid" data-dashboard-stats></div>
+  <div class="dashboard-grid">
+    <section class="panel col-8"><div class="panel-head"><div><h3>Tree Health Overview</h3><p>Current health distribution</p></div></div><div class="chart-wrap"><canvas id="healthChart"></canvas></div></section>
+    <section class="panel col-4"><div class="panel-head"><div><h3>Health Alerts</h3><p>Trees needing attention</p></div></div><div class="alert-list" data-alerts></div></section>
+    <section class="panel col-6"><div class="panel-head"><div><h3>Monthly Planting</h3><p>Registrations over the last 6 months</p></div></div><div class="chart-wrap"><canvas id="plantingChart"></canvas></div></section>
+    <section class="panel col-6"><div class="panel-head"><div><h3>Species Distribution</h3><p>Registered species mix</p></div></div><div class="chart-wrap"><canvas id="speciesChart"></canvas></div></section>
+    <section class="panel col-7"><div class="panel-head"><div><h3>Recently Registered</h3><p>Your newest tree profiles</p></div><a href="my-trees.html" class="btn btn-sm btn-secondary">View All</a></div><div class="table-wrap" data-recent-trees></div></section>
+    <section class="panel col-5"><div class="panel-head"><div><h3>Recent Activity</h3><p>Latest updates across your records</p></div></div><div data-recent-activity></div></section>
+    <section class="panel col-12"><div class="panel-head"><div><h3>Quick Actions</h3><p>Jump straight to common tasks</p></div></div><div class="quick-actions"><a class="quick-action" href="add-tree.html"><i class="fa-solid fa-tree-city"></i>Add New Tree</a><a class="quick-action" href="tree-health.html"><i class="fa-solid fa-heart-pulse"></i>Health Check</a><a class="quick-action" href="location.html"><i class="fa-solid fa-map"></i>Open Map</a><a class="quick-action" href="qr-generator.html"><i class="fa-solid fa-qrcode"></i>Generate QR</a></div></section>
+  </div>
+</div></main></div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script><script src="js/storage.js"></script><script src="js/app.js"></script><script src="js/dashboard.js"></script>
+</body></html>

@@ -1,0 +1,12 @@
+.fade-up { animation: fadeUp .7s ease both; }
+.fade-in { animation: fadeIn .7s ease both; }
+.slide-left { animation: slideLeft .7s ease both; }
+.pulse-soft { animation: pulseSoft 2.2s ease-in-out infinite; }
+.float-slow { animation: floatSlow 5s ease-in-out infinite; }
+.delay-1 { animation-delay:.12s }.delay-2{animation-delay:.24s}.delay-3{animation-delay:.36s}.delay-4{animation-delay:.48s}
+
+@keyframes fadeUp { from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none} }
+@keyframes fadeIn { from{opacity:0}to{opacity:1} }
+@keyframes slideLeft { from{opacity:0;transform:translateX(35px)}to{opacity:1;transform:none} }
+@keyframes pulseSoft { 0%,100%{transform:scale(1)}50%{transform:scale(1.035)} }
+@keyframes floatSlow { 0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)} }
