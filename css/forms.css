@@ -1,0 +1,13 @@
+.form-card { max-width:920px;margin:auto }
+.form-card .card-heading { margin-bottom:24px }
+.form-actions { display:flex;justify-content:flex-end;gap:10px;margin-top:26px;padding-top:20px;border-top:1px solid var(--border) }
+.input-icon-wrap { position:relative }
+.input-icon-wrap i { position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted) }
+.input-icon-wrap .form-control { padding-left:40px }
+.health-option { display:grid;grid-template-columns:repeat(4,1fr);gap:10px }
+.health-option input { position:absolute;opacity:0 }
+.health-option label { border:1px solid var(--border);border-radius:12px;padding:12px;text-align:center;cursor:pointer;font-weight:700;font-size:.82rem }
+.health-option input:checked + label { border-color:var(--green-500);background:var(--mint-100);box-shadow:0 0 0 3px rgba(18,183,106,.1) }
+.health-option label i { display:block;font-size:1.2rem;margin-bottom:5px }
+.health-option label[data-status="Healthy"] i{color:#0b9e62}.health-option label[data-status="Moderate"] i{color:#d69b16}.health-option label[data-status="Needs Attention"] i{color:#e47d22}.health-option label[data-status="Critical"] i{color:#dc3545}
+.form-tip { background:var(--mint-100);padding:14px;border-radius:12px;color:var(--green-800);font-size:.83rem }

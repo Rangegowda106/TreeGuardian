@@ -1,0 +1,17 @@
+.tree-detail-cover { height:420px;border-radius:24px;overflow:hidden;position:relative;margin-bottom:24px }
+.tree-detail-cover img { width:100%;height:100%;object-fit:cover }
+.tree-detail-cover::after { content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(3,29,20,.82)); }
+.tree-detail-cover-content { position:absolute;z-index:2;left:28px;right:28px;bottom:24px;color:#fff;display:flex;align-items:end;justify-content:space-between }
+.tree-detail-cover-content h1 { margin:0;font-size:2.5rem }.tree-detail-cover-content p{color:rgba(255,255,255,.75);margin:5px 0 0}
+.tree-detail-grid { display:grid;grid-template-columns:2fr 1fr;gap:22px }
+.detail-meta-grid { display:grid;grid-template-columns:repeat(2,1fr);gap:12px }
+.detail-item { padding:14px;border:1px solid var(--border);border-radius:12px;background:var(--mint-50) }
+.detail-item span { display:block;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.07em }
+.detail-item strong { font-size:.9rem }
+.health-ring { width:150px;height:150px;border-radius:50%;margin:10px auto 22px;display:grid;place-items:center;background:conic-gradient(var(--green-500) var(--score,75%),var(--mint-100) 0);position:relative }
+.health-ring::before { content:"";position:absolute;inset:13px;border-radius:50%;background:var(--surface-solid) }
+.health-ring strong { position:relative;font-size:2rem }
+.health-ring span { position:absolute;bottom:38px;font-size:.7rem;color:var(--muted) }
+.record-card { padding:15px;border:1px solid var(--border);border-radius:13px;margin-bottom:10px }
+.record-card-head { display:flex;justify-content:space-between;gap:10px }
+.record-card p { margin:8px 0 0;font-size:.83rem }
